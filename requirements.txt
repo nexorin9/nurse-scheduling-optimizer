@@ -1,0 +1,8 @@
+ortools
+pandas
+rich
+pydantic
+pytest
+ruff
+fastapi
+uvicorn
